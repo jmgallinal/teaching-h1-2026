@@ -21,4 +21,4 @@ if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
 
 # USEFUL
-# curl -X POST http://localhost:5000/send -H "Content-Type: application/json" -d '{"message": "Type Here the message you want to send in the Distributed System queue"}'
+# curl -X POST http://localhost:5001/send -H "Content-Type: application/json" -d '{"message": "Type Here the message you want to send in the Distributed System queue"}'
